@@ -12,11 +12,35 @@
             margin: auto;
         }
 
-        .amazon-link {
-            display: block;
+        .links {
+            max-width: 480px;
             margin: 20px auto;
-            /* 画像サイズに合わせて調整 */
-            width: 120px;
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        .links a {
+            display: inline-block;
+            margin: 6px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            background: #232f3e;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .links a.amm {
+            background: #d33;
+        }
+
+        .disclosure {
+            max-width: 480px;
+            margin: 10px auto 30px;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            font-family: sans-serif;
         }
     </style>
 </head>
@@ -26,10 +50,11 @@
     <br>
     <br>
     <br>
-    <a class="amazon-link" href="https://amzn.to/4gnUTE6"
-        target="_blank">
-        <img src="amazon.png" alt="Amazon" width="120">
-    </a>
+    <div class="links">
+        <a href="https://www.amazon.co.jp/gp/bestsellers/?tag=amm0b-22" target="_blank" rel="sponsored noopener">［PR］Amazon 売れ筋ランキングを見る</a>
+        <a class="amm" href="https://amm-manga.com/" target="_blank" rel="noopener">マンガのKindleセール情報はAMMで</a>
+    </div>
+    <p class="disclosure">Amazonのアソシエイトとして、当サイト運営者（AMM アニメマンガマスター）は適格販売により収入を得ています。</p>
     <script src="script.js"></script>
 </body>
 
